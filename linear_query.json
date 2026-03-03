@@ -1,0 +1,3 @@
+{
+    "query": "mutation { bas15: issueUpdate(id: \"075fb015-e6ef-4dae-b4d7-da8df9c2bcd9\", input: { stateId: \"537dc102-7ba8-44eb-b888-2e643c55a4c3\" }) { success } bas46: issueUpdate(id: \"1fb427f5-3c39-4670-b7f1-d6c99226080b\", input: { stateId: \"0ecd8381-06b6-4561-b4b2-6b3465f57d9e\" }) { success } bas20: issueUpdate(id: \"bb1e6442-41d5-4068-b1be-396669d13ef5\", input: { stateId: \"0ecd8381-06b6-4561-b4b2-6b3465f57d9e\" }) { success } }"
+}

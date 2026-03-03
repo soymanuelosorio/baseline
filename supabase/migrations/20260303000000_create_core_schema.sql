@@ -40,3 +40,29 @@ create table if not exists job_offers (
   notes text,
   created_at timestamptz default now()
 );
+
+-- Trigger for updated_at
+create or replace function update_updated_at_column()
+returns trigger as $$
+begin
+    new.updated_at = now();
+    return new;
+end;
+$$ language plpgsql;
+
+create trigger update_users_updated_at before update on users for each row execute procedure update_updated_at_column();
+create trigger update_financial_scenarios_updated_at before update on financial_scenarios for each row execute procedure update_updated_at_column();
+
+-- Trigger to create public.users profile on auth.users signup
+create or replace function public.handle_new_user()
+returns trigger as $$
+begin
+    insert into public.users (id, email, full_name)
+    values (new.id, new.email, new.raw_user_meta_data->>'full_name');
+    return new;
+end;
+$$ language plpgsql;
+
+create trigger on_auth_user_created
+    after insert on auth.users
+    for each row execute procedure public.handle_new_user();
