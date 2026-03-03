@@ -323,6 +323,9 @@ No renombrar estos eventos sin actualizar SPEC.md.
 
 ✅ F00.0 — Setup base de datos Supabase (N/A - Pre-requisito)
 ✅ F001 — Landing Value Proposition + Waitlist (BAS-15)
+✅ F002 — Infraestructura Supabase (Tablas & Cliente) (PICA-06)
+✅ F003 — Autenticación Magic Link & Protección de rutas (PICA-01)
+✅ F004 — Gestión de Escenarios de Vida (PICA-02) (BAS-25..29)
 
 ---
 
@@ -333,8 +336,7 @@ No renombrar estos eventos sin actualizar SPEC.md.
 > Vinculado al sprint actual en Linear.
 > El agente marca aquí qué historias están en curso.
 
-🏗️ PICA-06 — Infraestructura Supabase (Tablas & Cliente)
-🏗️ PICA-01 — Autenticación Supabase Auth
+🏗️ PICA-03 — Simulación de ofertas (Próximo)
 
 ---
 

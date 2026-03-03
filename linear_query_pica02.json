@@ -1,0 +1,3 @@
+{
+    "query": "{ bas25: issue(id: \"BAS-25\") { id } bas26: issue(id: \"BAS-26\") { id } bas27: issue(id: \"BAS-27\") { id } bas28: issue(id: \"BAS-28\") { id } bas29: issue(id: \"BAS-29\") { id } }"
+}
